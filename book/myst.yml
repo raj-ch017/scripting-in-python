@@ -9,6 +9,15 @@ project:
     - file: gdp.ipynb
     - file: cancer_risk.ipynb
     - file: baseball.ipynb
+    - file: dates.ipynb
+    - file: file_differences.ipynb
 site:
   template: book-theme
+  options:
+    logo: images/logo.png
+    logo_text: Scripting in Python
+    favicon: images/logo.png
+    style: book_style.css
+  parts:
+    primary_sidebar_footer: sidebar_footer.md
 

@@ -1,0 +1,181 @@
+# GDP Around the World
+---
+
+The **Gross Domestic Product (GDP)** of a country is the value of everything it produces in a year. This chapter uses World Bank GDP data from 1960 to 2025 to examine how countries compare today and how they got there.
+
+**In this chapter**
+
+- [Section 1: The Data](#section-1-the-data)
+- [Section 2: The World Today](#section-2-the-world-today)
+  - [Section 2.1: The Largest Economies](#section-2-1-the-largest-economies)
+  - [Section 2.2: GDP Per Person](#section-2-2-gdp-per-person)
+  - [Section 2.3: On The Map](#section-2-3-on-the-map)
+  - [Section 2.4: The Top 10 Since 1960](#section-2-4-the-top-10-since-1960)
+- [Section 3: Why Inflation Matters](#section-3-why-inflation-matters)
+- [Section 4: Shocks - 2008 and COVID](#section-4-shocks-2008-and-covid)
+  - [Section 4.1: Six Countries](#section-4-1-six-countries)
+  - [Section 4.2: The Largest Falls](#section-4-2-the-largest-falls)
+  - [Section 4.3: The Way Back](#section-4-3-the-way-back)
+- [Section 5: The Cold War and After](#section-5-the-cold-war-and-after)
+  - [Section 5.1: Two Superpowers](#section-5-1-two-superpowers)
+  - [Section 5.2: After the Berlin Wall](#section-5-2-after-the-berlin-wall)
+- [Section 6: What the Numbers Mean](#section-6-what-the-numbers-mean)
+- [Section 7: Sources](#section-7-sources)
+  - [Section 7.1: Data](#section-7-1-data)
+  - [Section 7.2: Further Reading](#section-7-2-further-reading)
+
+## Section 1: The Data
+
+The World Bank provides each measure as a CSV file, with one row per country and one column per year. Three of them are used here:
+
+- **GDP in current dollars**: the value at the prices of that year
+- **GDP in constant dollars**: the value with inflation taken out, in 2015 prices
+- **GDP per person**: GDP in constant dollars, divided by the number of people
+
+The files need some cleaning first. They start with four extra lines and include rows for groups such as "World" and "Euro area" next to the real countries. A separate file provides the region for each country and leaves the groups empty, so it can be used to tell them apart.
+
+## Section 2: The World Today
+
+### Section 2.1: The Largest Economies
+
+These are the 10 countries with the highest GDP in 2025, in current dollars.
+
+Ten countries make up about two-thirds of the GDP of all countries with data. The United States and China alone make up more than 40%. India is now the sixth-largest economy, just ahead of France.
+
+### Section 2.2: GDP Per Person
+
+A country with many people can have a large economy even if most of them earn little. Dividing by the number of people gives a very different list.
+
+Most of these are small, and several are financial centers. Their GDP can be much higher than what the people living there earn, because it also counts the profits of international companies and the work of people who live across the border.
+
+The largest economies are mostly not on this list. This table shows where each of the top 10 stands on both.
+
+The United States is the only country on both lists. The biggest gap is for India, which ranks 6th by GDP but 146th out of 197 countries with data when GDP is divided by population.
+
+### Section 2.3: On The Map
+
+The same numbers can be drawn on a map. Here, the countries are grouped into five categories by GDP per capita.
+
+![World map with countries in five groups by their GDP per person in 2025](images/gdp_per_person_map.svg)
+
+The differences are very large. GDP per person in Monaco, at the top, is more than 900 times that of Burundi, at the bottom. Of the 43 countries in the lowest group, 33 are in Sub-Saharan Africa.
+
+The gray areas have no data for 2025. Some are small territories, and Taiwan is not in the World Bank's list at all. Others, such as Afghanistan, Syria, Yemen, and North Korea, have had wars or share very little information. The missing countries are not a random sample, so the map may hide some of the poorest places.
+
+### Section 2.4: The Top 10 Since 1960
+
+The order of the largest economies has changed a lot. This chart shows the top 10 every five years. China, India, and Japan are highlighted because they moved the most. A country without a line to the next year dropped out of the top 10.
+
+The United States has been first the whole time. Japan rose to second place in 1968 and stayed there for four decades, until China passed it in 2010. India was already in the top 10 in the 1960s, was largely out of it from 1975 to 2009, and has since climbed to sixth place.
+
+Two things are worth knowing when reading this chart. The Soviet Union is missing because the World Bank has no data for it, even though it was one of the largest economies until it dissolved in 1991. The ranks also use current dollars, so a country can move up or down only because its currency changed in value. The next section looks at this more closely.
+
+## Section 3: Why Inflation Matters
+
+The first ranking above used current dollars, which works well for comparing countries in the same year. It does not work as well for following one country over time. GDP in current dollars changes for three reasons:
+
+- the country produces more or less
+- prices go up or down
+- the value of its currency changes against the US dollar
+
+Only the first one is real growth. Constant dollars keep the prices and the exchange rate at the 2015 level, so the other two are removed.
+
+Here are both versions for India and Japan. The lines meet in 2015 because that is the year the prices come from.
+
+India's GDP is 106 times as high as in 1960 in current dollars, but 27 times as high in constant dollars. The growth is real, but much of the first number is only due to higher prices.
+
+Japan shows the opposite problem. In current dollars, its economy appears to have been shrinking since 2012. In constant dollars, it has continued to grow slowly.
+
+In both cases, the economy grew while the current-dollar number fell. The main reason is the exchange rate. The rupee lost much of its value in 1991, and the yen has done the same since 2012, so the same amount of production was worth fewer dollars.
+
+This matters for the rest of the chapter. In current dollars, a government or a crisis could look good or bad only because a currency moved. From here on, all comparisons over time use **constant dollars**.
+
+## Section 4: Shocks - 2008 and COVID
+
+Two crises hit most of the world in the last 20 years. The financial crisis started in the United States and spread in 2008 and 2009. The COVID-19 pandemic shut down large parts of the economy in 2020.
+
+### Section 4.1: Six Countries
+
+To compare countries of very different sizes, each one is set to 100 in the last year before the crisis. A value of 95, then, means the economy is 5% smaller than it was before.
+
+The six countries went very different ways. China and India continued to grow, although India's growth slowed to about 3% in 2008. The United States and Germany shrank in 2009 and were back to their previous levels within a few years.
+
+Italy and Greece did not recover in this time. For them, the financial crisis was followed by a debt crisis in Europe. Greece continued to shrink until 2013, when its economy was 27% smaller than in 2007.
+
+The pandemic looks different. The fall was sudden, and in Italy, Greece, and India it was deeper than in 2009. But all of them started growing again in 2021 because the economy had been deliberately closed and could reopen.
+
+China was the only one of the six that did not shrink in 2020. Germany stands out for another reason. It fell less than Italy and Greece but has hardly grown since, and in 2025 its economy was only 1% larger than in 2019.
+
+### Section 4.2: The Largest Falls
+
+These are the countries whose GDP fell the most in the worst year of each crisis. Only economies of at least 10 billion dollars in the year before are included. In very small economies, a single event can significantly affect GDP.
+
+COVID reached far more countries. GDP fell in about half of these economies in 2009, but in more than 80% of them in 2020.
+
+The two lists have no country in common. In 2009, the Baltic countries (Latvia, Lithuania, and Estonia) were hit hardest after years of rapid growth financed by borrowed money. In 2020, places that depend on visitors fell the most, such as Macao, the Bahamas, and Mauritius.
+
+Not every fall in 2020 was caused by the pandemic, though. Venezuela, Libya, and Lebanon were already in deep political or economic crises.
+
+### Section 4.3: The Way Back
+
+A deep fall is not the only thing that matters. It's important to look at how long it takes to return to the level it had before the crisis.
+
+Every one of these countries that shrank in 2020 was back at its old level by 2022. After 2007, it took the United States three years and Italy 15 years. In 2025, Greece was still 14% below its 2007 level.
+
+So the pandemic caused a deeper fall in more countries, but the financial crisis did more lasting damage in some of them.
+
+## Section 5: The Cold War and After
+
+From the late 1940s to 1991, the United States and the Soviet Union competed in almost everything, from weapons to space travel. This section looks at the two economies and at what happened in Eastern Europe when the Soviet Union broke up.
+
+The World Bank has no data for the Soviet Union, so the first part of this section uses the Maddison Project Database. It was put together by economic historians, goes back much further, and still includes countries that no longer exist. Its values are in 2011 prices and account for the cost of living in each country, so they should not be compared with the World Bank numbers above.
+
+The Soviet Union did not measure GDP as other countries did, and its official figures are disputed. The numbers here are estimates that researchers made later, and other researchers have come to different ones.
+
+### Section 5.1: Two Superpowers
+
+Both countries became richer, but the gap between them grew. In 1946, GDP per capita was about $ 12,000 higher in the United States. By 1989, the difference was about 25,000 dollars.
+
+The Soviet Union was the first to put a satellite into orbit. This shows that a large country can lead in one field by investing heavily in it, even if its people are not rich.
+
+In relative terms, the Soviet Union did catch up for a while. Its GDP per person went from about a fifth of the American level in 1946 to 38% in 1975, although part of the early rise was recovery from the war. The whole economy got to 44%, helped by a larger population. After 1975, it fell behind again.
+
+The growth in each decade shows how this turned around:
+
+The Soviet Union grew faster than the United States in the 1950s and 1960s, and more slowly in the 1970s and 1980s.
+
+### Section 5.2: After the Berlin Wall
+
+The Berlin Wall opened in November 1989, and the Soviet Union broke up in December 1991. This plot goes back to the World Bank data, which tracks individual countries up to 2025. For some of them, it starts in 1990, so that year is set to 100.
+
+Changing from a planned economy to a market economy was hard everywhere, but not equally hard. Poland was back at its 1990 level after four years, and by 2025 its GDP per person was more than three times as high. In Russia, it fell by more than 40% and took until 2006 to come back. Even Greece did not fall that far after 2007.
+
+Ukraine never returned to its 1990 level in this data. It lost more than half of its GDP per person by 1998, and subsequent declines were driven by the financial crisis, the conflict that began in 2014, and the Russian invasion in 2022.
+
+The fall may look larger than what people felt. Some of what planned economies produced was of little use to anyone, and new private businesses were often missing from the statistics. The sources do not fully agree either. In the Maddison data, Ukraine does return to its previous level for a short time around 2007.
+
+## Section 6: What the Numbers Mean
+
+The following things stood out to me:
+
+* **Being large and rich are not the same**. India is the sixth-largest economy but ranks 146th in terms of GDP per capita. 
+* **The way GDP is measured can change the story**. In current dollars, Japan's economy shrank by 30% after 2012. In constant dollars, it grew by 10%.
+* **Recovery matters as much as the fall**. COVID hit more countries, but most of them recovered within three years. After the financial crisis, Italy needed 15 years, from 2007 to 2022, to return to its previous level.
+* **The same change can end quite differently**. Poland and Ukraine both left a planned economy around 1990. Poland is now more than three times as rich as it was then, and Ukraine is poorer. However, it must be noted that Ukraine's economic situation is affected by the ongoing war with Russia.
+
+GDP also leaves a lot out. It does not show how income is shared, unpaid work, or environmental damage.
+
+## Section 7: Sources
+
+### Section 7.1: Data
+
+- World Bank. *World Development Indicators*, updated on 16 December 2026. [GDP in current dollars](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD), [GDP in constant dollars](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD), and [GDP per person in constant dollars](https://data.worldbank.org/indicator/NY.GDP.PCAP.KD).
+- Bolt, J. and van Zanden, J. L. [*Maddison Project Database 2023*](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023). University of Groningen. It is described in: Bolt, J. and van Zanden, J. L. (2025). Maddison-style estimates of the evolution of the world economy: A new 2023 update. *Journal of Economic Surveys*, 39(2), 631–671.
+
+### Section 7.2: Further Reading
+
+- **The Baltic countries in 2008 and 2009**: Baudino, P. et al. (2022). [The 2008 financial crises in the Baltic countries](https://www.bis.org/fsi/fsicms3.pdf). Financial Stability Institute, Bank for International Settlements.
+- **Greece and the debt crisis**: Gourinchas, P.-O., Philippon, T., and Vayanos, D. (2017). [The Analytics of the Greek Crisis](https://www.journals.uchicago.edu/doi/10.1086/690239). *NBER Macroeconomics Annual*, 31.
+- **Lebanon in 2020**: World Bank (2021). [Lebanon Sinking into One of the Most Severe Global Crises Episodes](https://www.worldbank.org/en/news/press-release/2021/05/01/lebanon-sinking-into-one-of-the-most-severe-global-crises-episodes).
+- **Venezuela**: Economics Observatory. [Why did Venezuela's economy collapse?](https://economicsobservatory.com/why-did-venezuelas-economy-collapse)
+- **Eastern Europe after 1989**: Åslund, A. (2001). [The Myth of Output Collapse after Communism](https://carnegieendowment.org/research/2001/03/myth-of-output-collapse-after-communism). Carnegie Endowment for International Peace.
