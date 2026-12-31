@@ -7,6 +7,7 @@ project:
   toc:
     - file: intro.md
     - file: gdp.ipynb
+    - file: cancer_risk.ipynb
 site:
   template: book-theme
 
