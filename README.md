@@ -17,6 +17,8 @@ Projects from [Introduction to Scripting in Python](https://www.coursera.org/spe
 
 <h2 align="center">The Book</h2>
 
+**[Read the book online](https://raj-ch017.github.io/scripting-in-python/)**
+
 The projects of the course became a book. Every chapter takes one of them further, with newer data and more questions.
 
 | Chapter | What it is about |
@@ -49,10 +51,6 @@ Install the packages for course 4, then open a notebook from the `notebooks` fol
 ```
 pip install matplotlib pygal pygal_maps_world
 ```
-
-<h2 align="center">About the code</h2>
-
-I took these courses in 2022. The dates and baseball projects are my original code. The others were lost, and I rebuilt them in 2026 with the help of AI.
 
 <h2 align="center">Data</h2>
 
