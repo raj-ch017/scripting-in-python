@@ -8,6 +8,7 @@ project:
     - file: intro.md
     - file: gdp.ipynb
     - file: cancer_risk.ipynb
+    - file: baseball.ipynb
 site:
   template: book-theme
 
