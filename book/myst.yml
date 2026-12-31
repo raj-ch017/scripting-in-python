@@ -1,0 +1,12 @@
+version: 1
+project:
+  title: Scripting in Python
+  authors:
+    - name: Rajdeep Chakraborty
+  github: https://github.com/raj-ch017/scripting-in-python
+  toc:
+    - file: intro.md
+    - file: gdp.ipynb
+site:
+  template: book-theme
+
